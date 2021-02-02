@@ -1,1 +1,10 @@
-Welcome to the mkj-jkm.github.io wiki!
+# CCNA Study Resources
+
+## Youtube.com - FREE 
+
+## Online Courses - PAID
+
+## Websites
+
+## Software
+### Cisco Packet Tracer
